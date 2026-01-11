@@ -1,0 +1,21 @@
+SALES TRACKER TEMPLATE
+Instructions: Open this file in Excel or Google Sheets. Replace sample data with your own.
+
+Date,Customer,Product,Quantity,Unit Price,Total
+2024-01-01,Ahmed Khan,Laptop,2,50000,=D4*E4
+2024-01-02,Sara Ali,Smartphone,5,15000,=D5*E5
+2024-01-03,Ali Hassan,Tablet,3,25000,=D6*E6
+2024-01-04,Fatima Noor,Laptop,1,50000,=D7*E7
+2024-01-05,Omar Sheikh,Headphones,10,2000,=D8*E8
+
+DASHBOARD FORMULAS (copy these to your spreadsheet):
+Total Sales,=SUM(F4:F100)
+Total Units,=SUM(D4:D100)
+Number of Orders,=COUNTA(B4:B100)
+Average Order Value,=AVERAGE(F4:F100)
+
+FORMULA REFERENCE:
+SUM(range) - Adds all numbers in range
+AVERAGE(range) - Calculates average of numbers
+COUNTA(range) - Counts non-empty cells
+Multiply - Use asterisk: =D4*E4
